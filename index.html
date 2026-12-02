@@ -223,7 +223,8 @@ blockquote cite a{background:none}
 <body>
 
 <header class="site-hdr">
-  <a class="logo" href="#" data-page="home" target="_self">
+  <!-- LOGO: goes to HOME (same tab) -->
+  <a class="logo" href="https://home-page.lahoops.workers.dev/" target="_self" aria-label="LA HOOPS home">
     <svg viewBox="0 0 622 174" role="img" aria-label="LA HOOPS">
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0" stop-color="#bbb"/><stop offset="1" stop-color="#eee"/>
@@ -233,13 +234,13 @@ blockquote cite a{background:none}
     </svg>
   </a>
   <nav>
-    <a href="#" data-page="home" target="_self">HOME</a>
-    <a href="#" data-page="news" target="_self">NEWS</a>
-    <a href="#" data-page="wnba" target="_self">WNBA</a>
-    <a href="#" data-page="unrivaled" target="_self">UNRIVALED</a>
-    <a href="#" data-page="projectb" class="active" target="_self">PROJECT B</a>
-    <a href="#" data-page="euro" target="_self">EURO</a>
-    <a href="https://contact-us.lahoops.workers.dev/" data-page="contact" target="_self">CONTACT US</a>
+    <a href="https://home-page.lahoops.workers.dev/" target="_self">HOME</a>
+    <a href="https://main-page-news.lahoops.workers.dev/" target="_self">NEWS</a>
+    <a href="https://main-page-wnba.lahoops.workers.dev/" target="_self">WNBA</a>
+    <a href="https://main-page-unrivaled.lahoops.workers.dev/" target="_self">UNRIVALED</a>
+    <a href="https://main-page-project-b-basketball.lahoops.workers.dev/" target="_self" class="active">PROJECT B</a>
+    <a href="https://main-page-euro.lahoops.workers.dev/" target="_self">EURO</a>
+    <a href="https://contact-us.lahoops.workers.dev/" target="_self">CONTACT US</a>
   </nav>
 </header>
 
@@ -340,7 +341,7 @@ blockquote cite a{background:none}
         <div class="l">
           <div class="rd">Stop 01</div>
           <div class="vs">Seoul, South Korea</div>
-          <div class="st">Jan 6–12<small>2027 · Camp &amp; Draft</small></div>
+          <div class="st">Jan 6–12<small>2027 · Camp & Draft</small></div>
         </div>
         <div class="r">
           <figure class="ph" data-alt="Seoul, South Korea">
@@ -418,7 +419,7 @@ blockquote cite a{background:none}
           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFWK0A9WSGEdPS05kwn7KMxlRLifTSbuZQIjaj3C8Kh7uaxCvLk2dAwYA&s=10" alt="Lauren Jackson" referrerpolicy="no-referrer">
           <figcaption>Photo: Getty Images</figcaption>
         </figure>
-        <figure class="ph" data-alt="Alana Beard &amp; Advisory">
+        <figure class="ph" data-alt="Alana Beard & Advisory">
           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFWAQasa4HDXVFMGHNamiuPC-UuaZObVOwObDUqSpe539u3C5jBjcvlzPC&s=10" alt="Alana Beard and Project B circle" referrerpolicy="no-referrer">
           <figcaption>Photo: The Daily Sport/Instagram</figcaption>
         </figure>
@@ -565,33 +566,38 @@ blockquote cite a{background:none}
         <p class="sub">Pick a lane.</p>
         <ul class="ft-links">
           <li>
-            <a href="https://justwomenssports.com/" target="_self">
+            <a href="https://home-page.lahoops.workers.dev/" target="_self">
               <small>01</small>Home
             </a>
           </li>
           <li>
-            <a href="https://justwomenssports.com/" target="_self">
+            <a href="https://main-page-news.lahoops.workers.dev/" target="_self">
               <small>02</small>News
             </a>
           </li>
           <li>
-            <a href="https://justwomenssports.com/" target="_self">
+            <a href="https://main-page-wnba.lahoops.workers.dev/" target="_self">
               <small>03</small>WNBA
             </a>
           </li>
           <li>
-            <a href="https://justwomenssports.com/" target="_self">
+            <a href="https://main-page-unrivaled.lahoops.workers.dev/" target="_self">
               <small>04</small>Unrivaled
             </a>
           </li>
           <li>
-            <a href="https://justwomenssports.com/" target="_self">
+            <a href="https://main-page-project-b-basketball.lahoops.workers.dev/" target="_self">
               <small>05</small>Project B
             </a>
           </li>
           <li>
+            <a href="https://main-page-euro.lahoops.workers.dev/" target="_self">
+              <small>06</small>Euro
+            </a>
+          </li>
+          <li>
             <a href="https://contact-us.lahoops.workers.dev/" target="_self">
-              <small>06</small>CONTACT US
+              <small>07</small>CONTACT US
             </a>
           </li>
         </ul>
@@ -668,55 +674,25 @@ blockquote cite a{background:none}
 </footer>
 
 <script>
-(function(){
-  const LINKS = {
-    home: "",
-    news: "",
-    wnba: "",
-    unrivaled: "",
-    projectb: "",
-    euro: "",
-    contact: "https://contact-us.lahoops.workers.dev/"
-  };
-  const items = document.querySelectorAll(".site-hdr nav a");
-  document.querySelectorAll(".site-hdr a[data-page]").forEach(a => {
-    const page = a.dataset.page;
-    if (LINKS[page]) {
-      a.href = LINKS[page];
-      a.target = "_self";
-    }
-    a.addEventListener("click", e => {
-      if (!LINKS[page]) e.preventDefault();
-      items.forEach(i => i.classList.toggle("active", i.dataset.page === page));
-    });
-  });
-})();
-
 /* MORE FROM LA NEWS CARDS */
 var MORE=[
   {
-    img:'https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20261017__2300712802__v1__HighRes__2026WnbaFinalsGameOne-1792304686.jpg?resize=770%2C513&quality=80',
-    title:'The Valkyries’ teamwork to chase the dream',
-    date:'19 November, 2026',
-    url:'https://valkyries.wnba.com/watch/video/valkyries-top-assists-during-2026-championship-run'
+    img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKzVVFbAf7AEyg2Mwf9oXc9xqX5ZMJx-yD93ucDOkYbQ&s=10',
+    title:'2027 WNBA Calendar: Key Dates & Offseason Schedule',
+    date:'November 26, 2026',
+    url:'https://lahoops.github.io/wnba-calendar-2027/'
   },
   {
-    img:'https://justwomenssports.com/wp-content/uploads/2026/05/GettyImages-2275527189-1024x855.jpg',
+    img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDaQadhK0lD3bzGzlR38Fr0f6y3vDEosQNw6QlE0s8BFEmANUWJkD--Ppg&s=10',
+    title:'Unrivaled City Night: Lights, Culture & 3x3 Hoops',
+    date:'November 22, 2026',
+    url:'https://lahoops.github.io/unrivaled-city-night/'
+  },
+  {
+    img:'https://www.sportsnet.ca/wp-content/uploads/2026/06/Mabrey-768x432.jpg',
     title:'Toronto shocks the league, claims the No.1 pick',
-    date:'18 November, 2026',
-    url:''
-  },
-  {
-    img:'',
-    title:'Headline goes here',
-    date:'Add date',
-    url:''
-  },
-  {
-    img:'',
-    title:'Headline goes here',
-    date:'Add date',
-    url:''
+    date:'November 18, 2026',
+    url:'https://lahoops.github.io/toronto-draft-no1/'
   }
 ];
 
@@ -728,8 +704,7 @@ MORE.forEach(function(m){
 
   if(m.url){
     a.href=m.url;
-    a.target='_blank';
-    a.rel='noopener noreferrer';
+    a.target='_self';
   }
 
   var im=document.createElement('div');
